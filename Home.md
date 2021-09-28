@@ -3,15 +3,16 @@
 El programa necesitará un archivo json llamado "datos.json" que incluirá la configuración del mismo.
 El contenido de dicho archivo debe ser el siguiente:
 
-`{
-
+`
+{
     "emails":"",
     "URL" : "https://www.manga-barcelona.com/es/inicio.cfm",
     "delay" : 5000,
     "email_sender" : "",
     "email_password" : "",
     "keywords" :"entrada,ticket"
-}`
+}
+`
 
 Donde:
 * emails -> Listado de emails, separados por coma, donde se enviará la notificación cuando el programa detecte cambios en el contenido de la URL.
